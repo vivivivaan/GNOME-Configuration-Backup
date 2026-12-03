@@ -27,3 +27,4 @@ MacOS-Pixel-Dark
 MacOS-Pixel-Light
 Mignon-pastel
 Mignon-pastel-dark
+WoeUSB-ng

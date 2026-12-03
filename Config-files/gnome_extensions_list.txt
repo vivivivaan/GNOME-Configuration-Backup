@@ -220,7 +220,7 @@ Features:
 Requires Ambient Light Sensor (ALS) hardware support. Check the extension's home page for device compatibility.
   Path: /home/earth/.local/share/gnome-shell/extensions/adaptive-brightness@dmy3k.github.io
   URL: https://github.com/dmy3k/gnome-adaptive-brightness
-  Version: 33
+  Version: 34
   Enabled: Yes
   State: ACTIVE
 
@@ -508,7 +508,7 @@ sticky-notes@johanan.in
 Clipboard: cut, copy, and paste in a note read and write the system clipboard, only when you use them.
   Path: /home/earth/.local/share/gnome-shell/extensions/sticky-notes@johanan.in
   URL: https://github.com/johanan-23/gnome-sticky-notes
-  Version: 7
+  Version: 8
   Enabled: Yes
   State: ACTIVE
 
