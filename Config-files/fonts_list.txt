@@ -2,9 +2,11 @@
 CodeNewRoman
 
 /usr/local/share/fonts/truetype:
+Atkinson_Hyperlegible_Next
 FantasqueSansMono
 GoogleSansCode
 JetBrainsMono
+Momo_Trust_Sans
 NerdFontsSymbolsOnly
 RobotoMono
 SourceCodePro
