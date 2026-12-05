@@ -166,7 +166,11 @@ settings-version=10
 
 [blur-my-shell/appfolder]
 blur=true
-pipeline='pipeline_default_rounded'
+blur-behind-folders=false
+pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
+pipeline-dark='pipeline_migrated_dynamic_blur_3'
+pipeline-light='pipeline_migrated_dynamic_blur_3'
 style-dialogs=1
 
 [blur-my-shell/applications]
@@ -176,7 +180,7 @@ corner-when-maximized=false
 dynamic-opacity=false
 enable-all=true
 opacity=240
-pipeline='pipeline_default_rounded'
+pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 static-blur=false
@@ -189,17 +193,22 @@ blur=true
 corner-radius=150
 override-background=true
 pipeline='pipeline_default_rounded'
+pipeline-auto-mode=false
+pipeline-dark='pipeline_default_rounded'
+pipeline-light='pipeline_default_rounded'
 static-blur=false
 style-dash-to-dock=0
 
 [blur-my-shell/lockscreen]
-pipeline='pipeline_default_rounded'
-
-[blur-my-shell/overview]
-pipeline='pipeline_default'
-pipeline-auto-mode=false
+pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
+
+[blur-my-shell/overview]
+pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
+pipeline-dark='pipeline_migrated_dynamic_blur_3'
+pipeline-light='pipeline_migrated_dynamic_blur_3'
 style-components=3
 
 [blur-my-shell/panel]
@@ -221,17 +230,19 @@ unblur-in-overview=false
 blur=true
 osk-corner-radius=7
 override-background=true
-pipeline='pipeline_migrated_dynamic_blur'
+pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-auto-mode=false
-pipeline-dark='pipeline_default_rounded'
-pipeline-light='pipeline_default_rounded'
+pipeline-dark='pipeline_migrated_dynamic_blur_2'
+pipeline-light='pipeline_migrated_dynamic_blur_2'
 preserve-shell-theme=true
 screenshot-corner-radius=36
 static-blur=false
 style-popup=0
 
 [blur-my-shell/screenshot]
-pipeline='pipeline_default'
+pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-dark='pipeline_default'
+pipeline-light='pipeline_default_light'
 
 [blur-my-shell/window-list]
 pipeline='pipeline_default_rounded'
@@ -1055,7 +1066,7 @@ last-version-name-installed='17.0'
 layouts-json='[{"id":"Layout 1","tiles":[{"x":0,"y":0,"width":0.22,"height":0.5,"groups":[1,2]},{"x":0,"y":0.5,"width":0.22,"height":0.5,"groups":[1,2]},{"x":0.22,"y":0,"width":0.56,"height":1,"groups":[2,3]},{"x":0.78,"y":0,"width":0.22,"height":0.5,"groups":[3,4]},{"x":0.78,"y":0.5,"width":0.22,"height":0.5,"groups":[3,4]}]},{"id":"Layout 2","tiles":[{"x":0,"y":0,"width":0.22,"height":1,"groups":[1]},{"x":0.22,"y":0,"width":0.56,"height":1,"groups":[1,2]},{"x":0.78,"y":0,"width":0.22,"height":1,"groups":[2]}]},{"id":"Layout 3","tiles":[{"x":0,"y":0,"width":0.33,"height":1,"groups":[1]},{"x":0.33,"y":0,"width":0.67,"height":1,"groups":[1]}]},{"id":"Layout 4","tiles":[{"x":0,"y":0,"width":0.67,"height":1,"groups":[1]},{"x":0.67,"y":0,"width":0.33,"height":1,"groups":[1]}]},{"id":"1130647","tiles":[{"x":0,"y":0,"width":0.3333333333333333,"height":1,"groups":[1]},{"x":0.3333333333333333,"y":0,"width":0.3333333333333333,"height":1,"groups":[2,1]},{"x":0.6666666666666666,"y":0,"width":0.3333333333333344,"height":1,"groups":[2]}]},{"id":"1188443","tiles":[{"x":0,"y":0,"width":0.5,"height":1,"groups":[1]},{"x":0.5,"y":0,"width":0.49999999999999994,"height":1,"groups":[1]}]}]'
 outer-gaps=uint32 0
 overridden-settings='{"org.gnome.mutter.keybindings":{"toggle-tiled-right":"@as []","toggle-tiled-left":"@as []"},"org.gnome.desktop.wm.keybindings":{"maximize":"@as []","unmaximize":"@as []"},"org.gnome.mutter":{"edge-tiling":"false"}}'
-selected-layouts=[['Layout 1'], ['Layout 1']]
+selected-layouts=[['Layout 1'], ['Layout 1'], ['Layout 1']]
 show-indicator=false
 snap-assistant-threshold=25
 window-border-color='rgb(192,191,188)'
@@ -1130,9 +1141,9 @@ temperature-unit='celsius'
 auto-location=true
 condition-strip='icons'
 hour-format='24h'
-live-night=false
-live-scene='partly'
-live-temp=27.0
+live-night=true
+live-scene='moon'
+live-temp=27.300000000000001
 menu-style='animated'
 text-emboss=false
 
