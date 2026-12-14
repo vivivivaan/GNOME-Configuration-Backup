@@ -49,7 +49,7 @@ just-perfection-desktop@just-perfection
   Description: Tweak Tool to Customize GNOME Shell, Change the Behavior and Disable UI Elements
   Path: /home/earth/.local/share/gnome-shell/extensions/just-perfection-desktop@just-perfection
   URL: https://gitlab.gnome.org/jrahmatzadeh/just-perfection
-  Version: 37
+  Version: 38
   Enabled: Yes
   State: ACTIVE
 
@@ -175,7 +175,7 @@ X11: Alt+F2 => r
 Wayland: logout => login
   Path: /home/earth/.local/share/gnome-shell/extensions/gnome-ui-tune@itstime.tech
   URL: https://github.com/axxapy/gnome-ui-tune
-  Version: 27
+  Version: 28
   Enabled: Yes
   State: ACTIVE
 
@@ -334,14 +334,14 @@ window-control@carlo9890.github.io
 * Rules: a rule in ~/.config/gnome-window-control/rules.json places a matching window when it opens. The preferences window has an editor for the file that checks each rule as you type.
 * Keyboard: Super+Ctrl and a numpad key tile the focused window on a 4x2 grid. Super+Ctrl and the numpad * applies the rules again. You can rebind or unbind every shortcut in the preferences window.
 
-An optional top-bar icon applies the rules again and opens the preferences window. When you disable the extension, the D-Bus interface, the rules, the shortcuts and the icon stop.
+An optional top-bar icon turns the placement of new windows on and off, applies the rules again, starts a rule from the focused window, tiles the focused window and opens the preferences window. When you disable the extension, the D-Bus interface, the rules, the shortcuts and the icon stop.
 
 IMPORTANT: the D-Bus interface has no access control. Any application in your session can read your window titles and control your windows, also while the screen is locked. Do not enable the extension if that is not acceptable to you.
 
-wctl is a separate download and is not installed with this extension. Get it and the full documentation from the project page.
+wctl is a separate download and is not installed with this extension. Get it and the documentation at https://carlo9890.github.io/gnome-window-control/
   Path: /home/earth/.local/share/gnome-shell/extensions/window-control@carlo9890.github.io
   URL: https://github.com/carlo9890/gnome-window-control
-  Version: 27 (11)
+  Version: 30 (12)
   Enabled: Yes
   State: ACTIVE
 
@@ -452,7 +452,7 @@ wifi-gen-badge@ponez.github.io
 The generation comes from the link modulation reported by `iw` (HT, VHT, HE, EHT), so `iw` has to be installed.
   Path: /home/earth/.local/share/gnome-shell/extensions/wifi-gen-badge@ponez.github.io
   URL: https://github.com/ponez/wifi-gen-badge
-  Version: 1.1 (2)
+  Version: 1.2 (3)
   Enabled: Yes
   State: ACTIVE
 
@@ -470,7 +470,7 @@ sound-percentage@subashghimire.info.np
   Description: Display the current sound percentage in the system tray
   Path: /home/earth/.local/share/gnome-shell/extensions/sound-percentage@subashghimire.info.np
   URL: https://github.com/PublisherName/sound-percentage-gs-extension
-  Version: 5
+  Version: 6
   Enabled: Yes
   State: ACTIVE
 
@@ -508,7 +508,7 @@ sticky-notes@johanan.in
 Clipboard: cut, copy, and paste in a note read and write the system clipboard, only when you use them.
   Path: /home/earth/.local/share/gnome-shell/extensions/sticky-notes@johanan.in
   URL: https://github.com/johanan-23/gnome-sticky-notes
-  Version: 8
+  Version: 9
   Enabled: Yes
   State: ACTIVE
 
@@ -520,6 +520,24 @@ altf4-power-menu@alphabeast97.github.io
   Version: 13
   Enabled: Yes
   State: ACTIVE
+
+wellbeing-screen-time@thfaix.github.io
+  Name: Wellbeing Screen Time Monitor
+  Description: Today's screen time from GNOME Wellbeing in the top bar (e.g. 08h40m), with a gauge toward your daily limit and the last 7 days in the dropdown. Reads GNOME's own session history; nothing leaves your machine.
+  Path: /home/earth/.local/share/gnome-shell/extensions/wellbeing-screen-time@thfaix.github.io
+  URL: https://github.com/thfaix/wellbeing-screen-time
+  Version: 1.0.0 (5)
+  Enabled: No
+  State: INITIALIZED
+
+screen-privacy@nguyencobap.github.io
+  Name: Screen Privacy
+  Description: Blank physical displays manually or automatically during GNOME screen sharing while remote capture stays visible. Shows the current state and provides a panel switch.
+  Path: /home/earth/.local/share/gnome-shell/extensions/screen-privacy@nguyencobap.github.io
+  URL: https://github.com/nguyencobap/gnome-screen-privacy
+  Version: 0.4.0 (8)
+  Enabled: No
+  State: INITIALIZED
 
 apps-menu@gnome-shell-extensions.gcampax.github.com
   Name: Apps Menu

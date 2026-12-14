@@ -2,6 +2,7 @@
 CodeNewRoman
 
 /usr/local/share/fonts/truetype:
+arial
 Atkinson_Hyperlegible_Next
 FantasqueSansMono
 GoogleSansCode

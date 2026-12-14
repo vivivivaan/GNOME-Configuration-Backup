@@ -946,7 +946,7 @@ rss-feeds-settings='{}'
 [sanket]
 calendar-layout='wide'
 clock-style='compact'
-compact-expanded=false
+compact-expanded=true
 compact-layout='double'
 compact-mode='demand'
 notification-layout='merged'
@@ -1141,9 +1141,9 @@ temperature-unit='celsius'
 auto-location=true
 condition-strip='icons'
 hour-format='24h'
-live-night=true
-live-scene='moon'
-live-temp=26.5
+live-night=false
+live-scene='cloud'
+live-temp=23.199999999999999
 menu-style='animated'
 text-emboss=false
 
@@ -1152,6 +1152,11 @@ actual-city=0
 city='[]'
 disable-forecast=true
 position-in-panel='center'
+
+[wellbeing-screen-time]
+font-size=10
+show-icon=false
+time-format='colon-hm'
 
 [wetter]
 actual-city=0
