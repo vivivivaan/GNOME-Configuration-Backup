@@ -14,7 +14,7 @@ user-theme@gnome-shell-extensions.gcampax.github.com
   URL: https://gitlab.gnome.org/GNOME/gnome-shell-extensions
   Version: 51.0 (78)
   Enabled: Yes
-  State: ACTIVE
+  State: ERROR
 
 drive-menu@gnome-shell-extensions.gcampax.github.com
   Name: Removable Drive Menu
@@ -587,3 +587,21 @@ This extension is part of Classic Mode and is officially supported by GNOME. Ple
   Version: 51.0
   Enabled: No
   State: INITIALIZED
+
+quicktext@i-bahnasy
+  Name: QuickText
+  Description: Easily save text entries in the system tray
+  Path: /home/earth/.local/share/gnome-shell/extensions/quicktext@i-bahnasy
+  URL: https://github.com/i-bahnasy/QuickText
+  Version: 1
+  Enabled: Yes
+  State: ACTIVE
+
+calculator-extension@edjenn1998.github.io
+  Name: Top Bar Calculator
+  Description: A top-bar calculator with adjustable text sizes, keyboard input, and persistent calculation history.
+  Path: /home/earth/.local/share/gnome-shell/extensions/calculator-extension@edjenn1998.github.io
+  URL: https://github.com/edjenn1998/calculator-extension
+  Version: 1.0.0 (1)
+  Enabled: No
+  State: INACTIVE

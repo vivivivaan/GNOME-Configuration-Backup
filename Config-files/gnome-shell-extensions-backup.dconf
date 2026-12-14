@@ -260,6 +260,12 @@ steps=33
 [bring-out-submenu-of-power-off-logout]
 show-original-power-button=false
 
+[calculator]
+button-font-size=12
+display-font-size=18
+history-font-size=10
+history-limit=75
+
 [chronos]
 pref-indicator-paused-color='rgb(255,255,255)'
 pref-show-seconds=true
@@ -325,6 +331,9 @@ link-preview-orientation='vertical'
 [copyous/theme]
 color-scheme='system'
 theme='default'
+
+[cpu-temp]
+use-fahrenheit=false
 
 [custom-hot-corners-extended/misc]
 action-event-delay=85
@@ -946,7 +955,7 @@ rss-feeds-settings='{}'
 [sanket]
 calendar-layout='wide'
 clock-style='compact'
-compact-expanded=true
+compact-expanded=false
 compact-layout='double'
 compact-mode='demand'
 notification-layout='merged'
@@ -1141,9 +1150,9 @@ temperature-unit='celsius'
 auto-location=true
 condition-strip='icons'
 hour-format='24h'
-live-night=false
+live-night=true
 live-scene='cloud'
-live-temp=23.199999999999999
+live-temp=27.300000000000001
 menu-style='animated'
 text-emboss=false
 
