@@ -14,7 +14,7 @@ user-theme@gnome-shell-extensions.gcampax.github.com
   URL: https://gitlab.gnome.org/GNOME/gnome-shell-extensions
   Version: 51.0 (78)
   Enabled: Yes
-  State: ERROR
+  State: ACTIVE
 
 drive-menu@gnome-shell-extensions.gcampax.github.com
   Name: Removable Drive Menu
@@ -60,7 +60,7 @@ blur-my-shell@aunetx
 Please report bugs on GitHub instead of in the reviews, as reviews aren't checked for bug reports.
   Path: /home/earth/.local/share/gnome-shell/extensions/blur-my-shell@aunetx
   URL: https://github.com/aunetx/blur-my-shell
-  Version: 78
+  Version: 80
   Enabled: Yes
   State: ACTIVE
 
@@ -311,6 +311,7 @@ What's inside:
 * The moon carries the real lunar phase at night; sunrise and sunset bathe the card in golden-hour light
 * Eight days of forecast tiles, current conditions at a glance
 * Official weather advisories where a public source covers your location (US, Canada, Norway, most of Europe)
+* Optional air quality from US EPA AirNow or OpenAQ: the index, its category and the main pollutant on today's card - off by default
 * 21 languages with full bidirectional support: the entire card mirrors in Arabic, Hebrew, Persian and Urdu
 * Metric or imperial units, 12- or 24-hour clock, live scene previews in preferences
 * Three backdrop styles: animated sky, solid, or theme background with accent charts
@@ -319,10 +320,12 @@ Weather data from Open-Meteo (global), Met.no (ECMWF) and NOAA NWS - choose your
 
 No accounts, no tracking, no analytics: weather requests go straight from your machine to the provider you choose. Official weather advisories are fetched for your location from the responsible public services (NOAA NWS, Met.no, Environment Canada or MeteoAlarm) - also keyless and direct. Automatic detection prefers the system location service, with the standard GNOME prompt naming this extension; its IP-lookup and city-label fallbacks each contact one free keyless endpoint and are used only when needed. Nothing is cached on disk.
 
+Air quality is optional and off by default. If you turn it on, you add your own free API key from AirNow or OpenAQ. The key is kept in your GNOME keyring, never in settings or logs, and your location and key go straight from your machine to the provider you chose, only while it is on.
+
 Demo: https://github.com/vijaybala-lang/weatherglass/releases/download/v8/weatherglass-demo-card.mp4
   Path: /home/earth/.local/share/gnome-shell/extensions/weatherglass@vijaybala.dev
   URL: https://github.com/vijaybala-lang/weatherglass
-  Version: 25
+  Version: 32
   Enabled: Yes
   State: ACTIVE
 
@@ -526,7 +529,7 @@ wellbeing-screen-time@thfaix.github.io
   Description: Today's screen time from GNOME Wellbeing in the top bar (e.g. 08h40m), with a gauge toward your daily limit and the last 7 days in the dropdown. Reads GNOME's own session history; nothing leaves your machine.
   Path: /home/earth/.local/share/gnome-shell/extensions/wellbeing-screen-time@thfaix.github.io
   URL: https://github.com/thfaix/wellbeing-screen-time
-  Version: 1.0.0 (5)
+  Version: 1.1.1 (7)
   Enabled: No
   State: INITIALIZED
 
@@ -535,7 +538,25 @@ screen-privacy@nguyencobap.github.io
   Description: Blank physical displays manually or automatically during GNOME screen sharing while remote capture stays visible. Shows the current state and provides a panel switch.
   Path: /home/earth/.local/share/gnome-shell/extensions/screen-privacy@nguyencobap.github.io
   URL: https://github.com/nguyencobap/gnome-screen-privacy
-  Version: 0.4.0 (8)
+  Version: 0.4.1 (12)
+  Enabled: No
+  State: INITIALIZED
+
+quicktext@i-bahnasy
+  Name: QuickText
+  Description: Easily save text entries in the system tray
+  Path: /home/earth/.local/share/gnome-shell/extensions/quicktext@i-bahnasy
+  URL: https://github.com/i-bahnasy/QuickText
+  Version: 1
+  Enabled: No
+  State: INITIALIZED
+
+calculator-extension@edjenn1998.github.io
+  Name: Top Bar Calculator
+  Description: A top-bar calculator with adjustable text sizes, keyboard input, and persistent calculation history.
+  Path: /home/earth/.local/share/gnome-shell/extensions/calculator-extension@edjenn1998.github.io
+  URL: https://github.com/edjenn1998/calculator-extension
+  Version: 1.0.0 (1)
   Enabled: No
   State: INITIALIZED
 
@@ -587,21 +608,3 @@ This extension is part of Classic Mode and is officially supported by GNOME. Ple
   Version: 51.0
   Enabled: No
   State: INITIALIZED
-
-quicktext@i-bahnasy
-  Name: QuickText
-  Description: Easily save text entries in the system tray
-  Path: /home/earth/.local/share/gnome-shell/extensions/quicktext@i-bahnasy
-  URL: https://github.com/i-bahnasy/QuickText
-  Version: 1
-  Enabled: Yes
-  State: ACTIVE
-
-calculator-extension@edjenn1998.github.io
-  Name: Top Bar Calculator
-  Description: A top-bar calculator with adjustable text sizes, keyboard input, and persistent calculation history.
-  Path: /home/earth/.local/share/gnome-shell/extensions/calculator-extension@edjenn1998.github.io
-  URL: https://github.com/edjenn1998/calculator-extension
-  Version: 1.0.0 (1)
-  Enabled: No
-  State: INACTIVE

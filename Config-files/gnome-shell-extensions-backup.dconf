@@ -160,18 +160,19 @@ status-style='circle'
 devices=['{"name":"5B10W13958","mac":"2688"}', '{"name":"ALT Clip","mac":"DA:91:B5:F8:27:51"}']
 
 [blur-my-shell]
-pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_default_rounded': {'name': <'Default rounded'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000001'>, 'params': <{'unscaled_radius': <0>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur': {'name': <'Migrated dynamic blur'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.84999999999999998>}>}>]>}, 'pipeline_migrated_dynamic_blur_2': {'name': <'Migrated dynamic blur 2'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <0>, 'brightness': <0.75>}>}>]>}, 'pipeline_migrated_dynamic_blur_3': {'name': <'Migrated dynamic blur 3'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <100>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur_4': {'name': <'Migrated dynamic blur 4'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}, 'pipeline_default_light': {'name': <'Default (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_default_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_default_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.5)>, 'blend_mode': <3>}>}>]>}}
+pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_default_rounded': {'name': <'Default rounded'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000001'>, 'params': <{'unscaled_radius': <0>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur': {'name': <'Migrated dynamic blur'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.84999999999999998>}>}>]>}, 'pipeline_migrated_dynamic_blur_2': {'name': <'Migrated dynamic blur 2'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <0>, 'brightness': <0.75>}>}>]>}, 'pipeline_migrated_dynamic_blur_3': {'name': <'Migrated dynamic blur 3'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <100>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur_4': {'name': <'Migrated dynamic blur 4'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}, 'pipeline_default_light': {'name': <'Default (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_default_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_default_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.5)>, 'blend_mode': <0>}>}>]>}, 'pipeline_backdrop': {'name': <'Backdrop'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_backdrop_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>]>}, 'pipeline_dock': {'name': <'Dock'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_dock_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_dock_color'>, 'params': <{'color': <(0.12, 0.12, 0.13, 0.5)>}>}>]>}, 'pipeline_dock_light': {'name': <'Dock (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_dock_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_dock_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.65000000000000002)>}>}>]>}}
 rounded-blur-found=true
-settings-version=10
+settings-version=15
 
 [blur-my-shell/appfolder]
 blur=true
 blur-behind-folders=false
+override-background=true
 pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-auto-mode=false
 pipeline-dark='pipeline_migrated_dynamic_blur_3'
 pipeline-light='pipeline_migrated_dynamic_blur_3'
-style-dialogs=1
+style-dialogs=2
 
 [blur-my-shell/applications]
 blur=false
@@ -181,12 +182,14 @@ dynamic-opacity=false
 enable-all=true
 opacity=240
 pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 static-blur=false
 
 [blur-my-shell/coverflow-alt-tab]
 pipeline='pipeline_default_rounded'
+pipeline-auto-mode=false
 
 [blur-my-shell/dash-to-dock]
 blur=true
@@ -197,28 +200,33 @@ pipeline-auto-mode=false
 pipeline-dark='pipeline_default_rounded'
 pipeline-light='pipeline_default_rounded'
 static-blur=false
-style-dash-to-dock=0
+style-dash-to-dock=2
 
 [blur-my-shell/lockscreen]
 pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 
 [blur-my-shell/overview]
-pipeline='pipeline_migrated_dynamic_blur_3'
+blur=true
+override-overview-component-style=true
+pipeline='pipeline_default_rounded'
 pipeline-auto-mode=false
 pipeline-dark='pipeline_migrated_dynamic_blur_3'
 pipeline-light='pipeline_migrated_dynamic_blur_3'
-style-components=3
+style-components=2
 
 [blur-my-shell/panel]
 blur=true
+contrast-panel=false
 corner-radius=0
 force-light-text=true
 override-background=true
 override-background-dynamically=false
 override-background-dynamically-mode=1
 pipeline='pipeline_default_rounded'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 rounded-corners=0
@@ -230,22 +238,26 @@ unblur-in-overview=false
 blur=true
 osk-corner-radius=7
 override-background=true
+override-corner-radii=true
 pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-auto-mode=false
 pipeline-dark='pipeline_migrated_dynamic_blur_2'
+pipeline-dialog-backdrop='pipeline_backdrop'
 pipeline-light='pipeline_migrated_dynamic_blur_2'
 preserve-shell-theme=true
 screenshot-corner-radius=36
 static-blur=false
-style-popup=0
+style-popup=2
 
 [blur-my-shell/screenshot]
 pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 
 [blur-my-shell/window-list]
 pipeline='pipeline_default_rounded'
+pipeline-auto-mode=false
 
 [bottom-dash-panel]
 accent-color=true
@@ -1152,7 +1164,7 @@ condition-strip='icons'
 hour-format='24h'
 live-night=true
 live-scene='cloud'
-live-temp=27.300000000000001
+live-temp=25.600000000000001
 menu-style='animated'
 text-emboss=false
 

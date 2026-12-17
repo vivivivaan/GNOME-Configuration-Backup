@@ -218,7 +218,7 @@ restore-session=true
 restore-window-size=false
 scrollbar-policy='system'
 use-system-font=false
-window-size=(uint32 150, uint32 40)
+window-size=(uint32 211, uint32 49)
 
 [org/gnome/Ptyxis/Profiles/'f2934b33b5178457f29b4e8068d611e4']
 opacity=0.94999999999999996
@@ -249,7 +249,7 @@ right-margin-position=uint32 140
 show-line-numbers=true
 show-map=true
 show-right-margin=false
-style-scheme='Adwaita-dark'
+style-scheme='oblivion'
 use-system-font=false
 
 [org/gnome/Totem]
@@ -276,7 +276,7 @@ base=10
 button-mode='basic'
 currency-display='name'
 favorite-currencies=['CNY', 'EUR', 'GBP', 'USD', 'INR', 'KRW']
-history-tape=[('2,724÷4', '681'), ('27,260×3', '81,780'), ('81,780÷100', '817.8'), ('681×4', '2,724'), ('817.8×4', '3,271.2'), ('817.8×3', '2,453.4')]
+history-tape=[('2,724÷4', '681'), ('27,260×3', '81,780'), ('81,780÷100', '817.8'), ('681×4', '2,724'), ('817.8×4', '3,271.2'), ('817.8×3', '2,453.4'), ('444−365', '79'), ('79÷30', '2.633'), ('365+60', '425'), ('425+20', '445'), ('30×14', '420'), ('420+25', '445'), ('444', '444'), ('30×14+20', '440'), ('30×14+24', '444'), ('365+60', '425'), ('425+20', '445'), ('365+60', '425'), ('425+19', '444'), ('365+60+17', '442')]
 number-format='automatic'
 refresh-interval=86400
 show-thousands=true
@@ -301,11 +301,11 @@ world-clocks=[{'location': <(uint32 2, <('Hyderabad', 'VOHY', true, [(0.30455995
 [org/gnome/clocks/state/window]
 maximized=false
 panel-id='world'
-size=(716, 611)
+size=(717, 558)
 
 [org/gnome/control-center]
 last-panel='wifi'
-window-state=(1290, 836, false)
+window-state=(1214, 823, false)
 
 [org/gnome/deja-dup]
 backend='drive'
@@ -408,7 +408,7 @@ name='Calibre'
 translate=false
 
 [org/gnome/desktop/app-folders/folders/d16e2496-eedd-4088-ba5f-c39f0c9fd16d]
-apps=['org.gnome.Calculator.desktop', 'org.gnome.Calendar.desktop', 'org.gnome.Characters.desktop', 'org.gnome.Connections.desktop', 'org.gnome.SimpleScan.desktop', 'org.gnome.Papers.desktop', 'org.gnome.FileRoller.desktop', 'org.gnome.Firmware.desktop', 'org.gnome.Decibels.desktop', 'org.gnome.seahorse.Application.desktop', 'org.kde.kate.desktop']
+apps=['org.gnome.Calculator.desktop', 'org.gnome.Calendar.desktop', 'org.gnome.Characters.desktop', 'org.gnome.Connections.desktop', 'org.gnome.SimpleScan.desktop', 'org.gnome.Papers.desktop', 'org.gnome.FileRoller.desktop', 'org.gnome.Firmware.desktop', 'hp-uiscan.desktop', 'hplip.desktop', 'org.gnome.Decibels.desktop', 'org.gnome.seahorse.Application.desktop', 'org.kde.kate.desktop']
 name='Basics'
 translate=false
 
@@ -1047,7 +1047,7 @@ show-create-link=true
 show-delete-permanently=true
 
 [org/gnome/nautilus/window-state]
-initial-size=(1372, 835)
+initial-size=(959, 526)
 initial-size-file-chooser=(1232, 774)
 maximized=false
 
@@ -1086,14 +1086,14 @@ highlight-color='yellow'
 highlight-stroke=2.0
 pen-color='blue'
 pen-stroke=1.0
-show-sidebar=false
+show-sidebar=true
 sidebar-page='links'
 sizing-mode='free'
 text-color='blue'
-window-height=856
-window-maximized=false
+window-height=836
+window-maximized=true
 window-width=828
-zoom=0.26608334564870817
+zoom=0.86098281933642118
 
 [org/gnome/papers/previewer]
 window-height=1000
@@ -1164,7 +1164,7 @@ last-folder-path='/home/earth/Downloads'
 last-folder-path='/home/earth/Documents/Logseq-Notes'
 
 [org/gnome/portal/filechooser/com.microsoft.VSCode]
-last-folder-path='/home/earth/workspace/tutorial'
+last-folder-path='/home/earth/GNOME-Configuration-Backup'
 
 [org/gnome/portal/filechooser/com.microsoft.VSCodeInsiders]
 last-folder-path='/home/earth/workspace/dsa-practice'
@@ -1185,7 +1185,7 @@ last-folder-path='/home/raj/GNOME-Configuration-Backup'
 last-folder-path='/home/earth/UI/MacTahoe-gtk-theme'
 
 [org/gnome/portal/filechooser/de.wwwtech.gitte]
-last-folder-path='/home/earth/UI'
+last-folder-path='/home/earth/workspace'
 
 [org/gnome/portal/filechooser/gitcomet]
 last-folder-path='/home/earth/Documents/Logseq-Notes/Technical'
@@ -1276,6 +1276,9 @@ last-folder-path='/home/earth/Downloads'
 
 [org/gnome/portal/filechooser/org.localsend.localsend_app]
 last-folder-path='/home/earth/Downloads/Kdramas OST/Can this love be translated?/김민석 (멜로망스) & 웬디 (WENDY) - 이 사랑 통역 되나요_ (Soundtrack from the Netflix Series)/김민석 (멜로망스) & 웬디 (WENDY) - 이 사랑 통역 되나요? (Soundtrack from the Netflix Series)'
+
+[org/gnome/portal/filechooser/org.telegram.desktop]
+last-folder-path='/home/earth/Downloads'
 
 [org/gnome/portal/filechooser/studio.planetpeanut.Bobby]
 last-folder-path='/home/earth/.local/share/copyous@boerdereinar.dev'
@@ -1403,11 +1406,11 @@ sleep-inactive-ac-type='suspend'
 enabled-connections=@as []
 
 [org/gnome/shell]
-app-picker-layout=[{'d16e2496-eedd-4088-ba5f-c39f0c9fd16d': <{'position': <0>}>, 'org.gnome.clocks.desktop': <{'position': <1>}>, 'f720d708-b404-45e1-8674-5f1222817691': <{'position': <2>}>, '37ffe18c-2738-40bc-b4c7-24c4fcd7280c': <{'position': <3>}>, 'teku.desktop': <{'position': <4>}>, 'limusic.desktop': <{'position': <5>}>, 'io.github.debasish_patra_1987.linuxthemestore.desktop': <{'position': <6>}>, 'io.gitlab.ilshat_apps.manuscript.desktop': <{'position': <7>}>, '54c8bdb9-745d-4b5c-a532-de342a780c2e': <{'position': <8>}>, 'bc153b06-5ad6-4f68-806d-d7ed76af745a': <{'position': <9>}>, 'org.qbittorrent.qBittorrent.desktop': <{'position': <10>}>, 'com.bilingify.readest.desktop': <{'position': <11>}>, 'io.github.vikdevelop.SaveDesktop.desktop': <{'position': <12>}>, 'chrome-gfgbgjphjkdhefmnmbhogcpckgpapbag-Default.desktop': <{'position': <13>}>, 'spotify.desktop': <{'position': <14>}>, '95876710-5963-4eb5-8152-6b9f5a9b7f6e': <{'position': <15>}>, 'System': <{'position': <16>}>, 'org.telegram.desktop.desktop': <{'position': <17>}>, 'org.torproject.torbrowser-launcher.desktop': <{'position': <18>}>, 'io.github.flattool.Warehouse.desktop': <{'position': <19>}>, 'windscribe.desktop': <{'position': <20>}>}]
+app-picker-layout=[{'d16e2496-eedd-4088-ba5f-c39f0c9fd16d': <{'position': <0>}>, 'org.gnome.clocks.desktop': <{'position': <1>}>, 'f720d708-b404-45e1-8674-5f1222817691': <{'position': <2>}>, '37ffe18c-2738-40bc-b4c7-24c4fcd7280c': <{'position': <3>}>, 'com.flectar.mail.desktop': <{'position': <4>}>, 'teku.desktop': <{'position': <5>}>, 'limusic.desktop': <{'position': <6>}>, 'io.gitlab.ilshat_apps.manuscript.desktop': <{'position': <7>}>, '54c8bdb9-745d-4b5c-a532-de342a780c2e': <{'position': <8>}>, 'bc153b06-5ad6-4f68-806d-d7ed76af745a': <{'position': <9>}>, 'org.qbittorrent.qBittorrent.desktop': <{'position': <10>}>, 'com.bilingify.readest.desktop': <{'position': <11>}>, 'io.github.vikdevelop.SaveDesktop.desktop': <{'position': <12>}>, 'chrome-gfgbgjphjkdhefmnmbhogcpckgpapbag-Default.desktop': <{'position': <13>}>, 'spotify.desktop': <{'position': <14>}>, '95876710-5963-4eb5-8152-6b9f5a9b7f6e': <{'position': <15>}>, 'System': <{'position': <16>}>, 'org.telegram.desktop.desktop': <{'position': <17>}>, 'org.torproject.torbrowser-launcher.desktop': <{'position': <18>}>, 'io.github.flattool.Warehouse.desktop': <{'position': <19>}>, 'windscribe.desktop': <{'position': <20>}>}]
 command-history=['r', 'echo $XDG_SESSION_TYPE', 'lg']
 disable-user-extensions=false
-disabled-extensions=['notification-timeout@chlumskyvaclav.gmail.com', 'monitor@astraext.github.io', 'just_shows_memory_usage@troizet.github.com', 'snapd-prompting@canonical.com', 'applications-overview-tooltip@RaphaelRochet', 'hidetopbar@mathieu.bidon.ca', 'volume_scroller@francislavoie.github.io', 'aztaskbar@aztaskbar.gitlab.com', 'clipboard-indicator@tudmotu.com', 'mediacontrols@cliffniff.github.com', 'dropbeat@romanlefler.com', 'kiwi@kemma', 'pomodoro@zhuravkovigor.dev', 'focuslock@kavinda', 'clipmaster@gnome.extension', 'appgridbuttonintoppanel@raphaelian', 'timeFromStart@pic16f877ccs.github.com', 'mute-unmute@mcast.gnomext.com', '1440@ravener.github.com', 'vertical-app-grid@lublst.github.io', 'app-grid-tuner@m-lab', 'ding@rastersoft.com', 'day-progress@arcaege.github.io', 'pomodoro@youcefzaid.github.io', 'chronos@time-tracker.com', 'quickshutdownbutton@feelfree2useit.outlook.com', 'background-logo@fedorahosted.org', 'mirror@distro.com', 'brightness-step@sholehbaktiabadi.github.io', 'logout-in-power-menu@codegod100.github.io', 'one-thing@github.com', 'notedock@joquers.github.io', 'syncthing@gnome.2nv2u.com', 'notes-with-history@grizzlysmit.smit.id.au', 'wellbeingtoggle@m51.io', 'wetter@mlkonrad.github.com', 'dynamic-music-pill@andbal', 'media-controller@naimur', 'awesome-media-controller@devduo-org', 'flickernaut@imoize.github.io', 'glidedock@bquangthien25.github.io', 'all-in-one-clipboard@NiffirgkcaJ.github.com', 'Move_Clock@rmy.pobox.com', 'global-menu@unmade.space', 'zclock@lorens', 'transparent-window-moving@noobsai.github.com', 'todoit@wassimbj.github.io', 'window-list@gnome-shell-extensions.gcampax.github.com', 'rounded-window-corners@ztrahmet.github.io', 'apps-menu@gnome-shell-extensions.gcampax.github.com', 'unified-panel@aleixenandros.me', 'screen-privacy@nguyencobap.github.io', 'wellbeing-screen-time@thfaix.github.io', 'calculator-extension@edjenn1998.github.io']
-enabled-extensions=['launch-new-instance@gnome-shell-extensions.gcampax.github.com', 'just-perfection-desktop@just-perfection', 'update-extension@purejava.org', 'tweaks-system-menu@extensions.gnome-shell.fifi.org', 'drive-menu@gnome-shell-extensions.gcampax.github.com', 'open-desktop-location@laura.media', 'apt-update-indicator@franglais125.gmail.com', 'updateindicator@aegirxx.googlemail.com', 'new-apt-update-indicator@hamburgerjungejr', 'systemd-offline-update@swsnr.de', 'disconnect-wifi@kgshank.net', 'media-progress@krypion17', 'gnome-shell-trash-extension', 'mprisLabel@moon-0xff.github.com', 'gspotify@sogi.is-a.dev', 'apps@github.com.howbea', 'egg-timer@gregorriegler.com', 'custom-osd@neuromorph', 'quicknotes@dsabolo.github.io', 'right-click-next@derVedro', 'fq@megh', 'bettervolume@tudmotu.com', 'floating-mini-panel@ghi59.github.com', 'adaptive-brightness@dmy3k.github.io', 'rounded-window-corners@yilozt', 'batteryIcon@slim8916.github.io', 'gnome-ui-tune@itstime.tech', 'cronomix@zagortenay333', 'battery-indicator-icon@Deminder', 'BringOutSubmenuOfPowerOffLogoutButton@pratap.fastmail.fm', 'night-light-scroll@fthx', 'notification-banner-reloaded@marcinjakubowski.github.com', 'night-light-slider-updated@vilsbeg.codeberg.org', 'clipflow-pro@nickotmazgin.github.io', 'AlphabeticalAppGrid@stuarthayhurst', 'no-titlebar-when-maximized@alec.ninja', 'status-icons@gnome-shell-extensions.gcampax.github.com', 'simple-timer@majortomvr.github.com', 'bottom-dash-panel@fthx', 'add-to-desktop@tommimon.github.com', 'panelcolor@itsfernn', 'blur-my-shell@aunetx', 'pomodoro-timer@Oguzhankokulu.github.com', 'hide-keyboard-layout@sitnik.ru', 'restartto@tiagoporsch.github.io', 'mediaseekbar@carlosjdelgado', 'slider-percentages@imdarktom', 'trayIconsReloaded@selfmade.pl', 'avatar-quick-settings@github.leginreklaw', 'copyous@boerdereinar.dev', 'Bluetooth-Battery-Meter@maniacx.github.com', 'bluetooth-battery@michalw.github.com', 'sticky-notes-integration@joaocandre', 'active-app-indicator@morhenac', 'docker@stickman_0x00.com', 'modernclock@gnome-port', 'emoji-copy@felipeftn', 'custom-hot-corners-extended@G-dH.github.com', 'panelnote-extended@qomarhsn.com', 'globalmenu@ShiroOSL.github.io', 'wireless-hid@chlumskyvaclav.gmail.com', 'screenshort-cut@pauloimon', 'reboottouefi@ubaygd.com', 'fnlock-switch-tp-comp-usb-kb@goloshubov.github.io', 'weatherglass@vijaybala.dev', 'compact-quick-settings@gnome-shell-extensions.mariospr.org', 'gnome-transparent-windows@sonersg.com', 'show-desktop-button@amivaleo', 'sanket@narkagni', 'dash-to-panel@jderose9.github.com', 'window-control@carlo9890.github.io', 'nvidia-smi@nyndow.github.io', 'gnome-muzei-wallpaper@komfushee', 'password-generator@loginone', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'show-desktop-from-overview@linuxitos.local', 'restart-button@local', 'gtk4-ding@smedius.gitlab.com', 'advanced-media-controller@sanjai.com', 'shell-recent-opened@lsantiagoba', 'simple-taskbar@sultech', 'dash2dock-lite@icedman.github.com', 'macos-dock@vinnytherobot.github.io', 'native-dock@mawi.ink', 'docka@devster3000', 'gnomelets@mcast.gnomext.com', 'openbar@neuromorph', 'aurora-shell@luminusos.github.io', 'ankh-do@thesant0x.github.io', 'desktop-world-clocks@infamous-pattern.github.io', 'mantel@jith.github.io', 'quicknotes@cloudchitect.com', 'dock-window-preview@quivio', 'weatherpanel@attentivecoder', 'weather-prime@weather-prime', 'ddterm@amezin.github.com', 'taskdock@joquers.github.io', 'glean@gunwald.gitlab.com', '4ever@4ever-extension.stradios', 'activityOrganizer@sainathmurali.github.io', 'wifi-gen-badge@ponez.github.io', 'tray-drawer@igorcardosoy', 'quick-settings-tray@soltros', 'appindicatorsupport@rgcjonas.gmail.com', 'transparent-move@edjenn1998', 'rounded-windows@marcosgt.github.io', 'Rounded_Corners@lennart-k', 'sound-percentage@subashghimire.info.np', 'todav@aperte.dev', 'rss-feed@gnome-shell-extension.todevelopers.github.com', 'osd-volume-number@deminder', 'window-nativizer@everyx.github.io', 'todo.txt@bart.libert.gmail.com', 'sound-percentage@maestroschan.fr', 'glyphous@supsugam.github.com', 'drop-to-shell@gunwald.gitlab.com', 'gnome-center@smsanagustin.github.io', 'winzones@euschi.github.io', 'window-title-pro@eprahemi.github.io', 'panel-corners@aunetx', 'rounded-window-corners@fxgn', 'sysmonitor@talhasiddique7', 'system-monitor-panel@naimur', 'Vitals@CoreCoding.com', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'status-tray@keithvassallo.com', 'lid-switch@dhyandevp', 'ClipboardManger@hossamasr.com', 'quick-settings-tweaks@qwreey', 'silver-dock@simonlinuxcraft.github.io', 'sticky-notes@johanan.in', 'keyboard_modifiers_status@sneetsher', 'laccy@mlkonrad.github.com', 'litsycal@mlkonrad.github.com', 'focus-timer@focustimerhq.github.io', 'ampere@crian', 'altf4-power-menu@alphabeast97.github.io', 'tasks@fthx', 'dash-to-dock@micxgx.gmail.com', 'tilingshell@ferrarodomenico.com', 'window-padding@pvlamkhtn.github.io', 'quicktext@i-bahnasy', 'cpu-temp@serfdon.com']
+disabled-extensions=['notification-timeout@chlumskyvaclav.gmail.com', 'monitor@astraext.github.io', 'just_shows_memory_usage@troizet.github.com', 'snapd-prompting@canonical.com', 'applications-overview-tooltip@RaphaelRochet', 'hidetopbar@mathieu.bidon.ca', 'volume_scroller@francislavoie.github.io', 'aztaskbar@aztaskbar.gitlab.com', 'clipboard-indicator@tudmotu.com', 'mediacontrols@cliffniff.github.com', 'dropbeat@romanlefler.com', 'kiwi@kemma', 'pomodoro@zhuravkovigor.dev', 'focuslock@kavinda', 'clipmaster@gnome.extension', 'appgridbuttonintoppanel@raphaelian', 'timeFromStart@pic16f877ccs.github.com', 'mute-unmute@mcast.gnomext.com', '1440@ravener.github.com', 'vertical-app-grid@lublst.github.io', 'app-grid-tuner@m-lab', 'ding@rastersoft.com', 'day-progress@arcaege.github.io', 'pomodoro@youcefzaid.github.io', 'chronos@time-tracker.com', 'quickshutdownbutton@feelfree2useit.outlook.com', 'background-logo@fedorahosted.org', 'mirror@distro.com', 'brightness-step@sholehbaktiabadi.github.io', 'logout-in-power-menu@codegod100.github.io', 'one-thing@github.com', 'notedock@joquers.github.io', 'syncthing@gnome.2nv2u.com', 'notes-with-history@grizzlysmit.smit.id.au', 'wellbeingtoggle@m51.io', 'wetter@mlkonrad.github.com', 'dynamic-music-pill@andbal', 'media-controller@naimur', 'awesome-media-controller@devduo-org', 'flickernaut@imoize.github.io', 'glidedock@bquangthien25.github.io', 'all-in-one-clipboard@NiffirgkcaJ.github.com', 'Move_Clock@rmy.pobox.com', 'global-menu@unmade.space', 'zclock@lorens', 'transparent-window-moving@noobsai.github.com', 'todoit@wassimbj.github.io', 'window-list@gnome-shell-extensions.gcampax.github.com', 'rounded-window-corners@ztrahmet.github.io', 'apps-menu@gnome-shell-extensions.gcampax.github.com', 'unified-panel@aleixenandros.me', 'screen-privacy@nguyencobap.github.io', 'wellbeing-screen-time@thfaix.github.io', 'calculator-extension@edjenn1998.github.io', 'quicktext@i-bahnasy']
+enabled-extensions=['launch-new-instance@gnome-shell-extensions.gcampax.github.com', 'just-perfection-desktop@just-perfection', 'update-extension@purejava.org', 'tweaks-system-menu@extensions.gnome-shell.fifi.org', 'drive-menu@gnome-shell-extensions.gcampax.github.com', 'open-desktop-location@laura.media', 'apt-update-indicator@franglais125.gmail.com', 'updateindicator@aegirxx.googlemail.com', 'new-apt-update-indicator@hamburgerjungejr', 'systemd-offline-update@swsnr.de', 'disconnect-wifi@kgshank.net', 'media-progress@krypion17', 'gnome-shell-trash-extension', 'mprisLabel@moon-0xff.github.com', 'gspotify@sogi.is-a.dev', 'apps@github.com.howbea', 'egg-timer@gregorriegler.com', 'custom-osd@neuromorph', 'quicknotes@dsabolo.github.io', 'right-click-next@derVedro', 'fq@megh', 'bettervolume@tudmotu.com', 'floating-mini-panel@ghi59.github.com', 'adaptive-brightness@dmy3k.github.io', 'rounded-window-corners@yilozt', 'batteryIcon@slim8916.github.io', 'gnome-ui-tune@itstime.tech', 'cronomix@zagortenay333', 'battery-indicator-icon@Deminder', 'BringOutSubmenuOfPowerOffLogoutButton@pratap.fastmail.fm', 'night-light-scroll@fthx', 'notification-banner-reloaded@marcinjakubowski.github.com', 'night-light-slider-updated@vilsbeg.codeberg.org', 'clipflow-pro@nickotmazgin.github.io', 'AlphabeticalAppGrid@stuarthayhurst', 'no-titlebar-when-maximized@alec.ninja', 'status-icons@gnome-shell-extensions.gcampax.github.com', 'simple-timer@majortomvr.github.com', 'bottom-dash-panel@fthx', 'add-to-desktop@tommimon.github.com', 'panelcolor@itsfernn', 'blur-my-shell@aunetx', 'pomodoro-timer@Oguzhankokulu.github.com', 'hide-keyboard-layout@sitnik.ru', 'restartto@tiagoporsch.github.io', 'mediaseekbar@carlosjdelgado', 'slider-percentages@imdarktom', 'trayIconsReloaded@selfmade.pl', 'avatar-quick-settings@github.leginreklaw', 'copyous@boerdereinar.dev', 'Bluetooth-Battery-Meter@maniacx.github.com', 'bluetooth-battery@michalw.github.com', 'sticky-notes-integration@joaocandre', 'active-app-indicator@morhenac', 'docker@stickman_0x00.com', 'modernclock@gnome-port', 'emoji-copy@felipeftn', 'custom-hot-corners-extended@G-dH.github.com', 'panelnote-extended@qomarhsn.com', 'globalmenu@ShiroOSL.github.io', 'wireless-hid@chlumskyvaclav.gmail.com', 'screenshort-cut@pauloimon', 'reboottouefi@ubaygd.com', 'fnlock-switch-tp-comp-usb-kb@goloshubov.github.io', 'weatherglass@vijaybala.dev', 'compact-quick-settings@gnome-shell-extensions.mariospr.org', 'gnome-transparent-windows@sonersg.com', 'show-desktop-button@amivaleo', 'sanket@narkagni', 'dash-to-panel@jderose9.github.com', 'window-control@carlo9890.github.io', 'nvidia-smi@nyndow.github.io', 'gnome-muzei-wallpaper@komfushee', 'password-generator@loginone', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'show-desktop-from-overview@linuxitos.local', 'restart-button@local', 'gtk4-ding@smedius.gitlab.com', 'advanced-media-controller@sanjai.com', 'shell-recent-opened@lsantiagoba', 'simple-taskbar@sultech', 'dash2dock-lite@icedman.github.com', 'macos-dock@vinnytherobot.github.io', 'native-dock@mawi.ink', 'docka@devster3000', 'gnomelets@mcast.gnomext.com', 'openbar@neuromorph', 'aurora-shell@luminusos.github.io', 'ankh-do@thesant0x.github.io', 'desktop-world-clocks@infamous-pattern.github.io', 'mantel@jith.github.io', 'quicknotes@cloudchitect.com', 'dock-window-preview@quivio', 'weatherpanel@attentivecoder', 'weather-prime@weather-prime', 'ddterm@amezin.github.com', 'taskdock@joquers.github.io', 'glean@gunwald.gitlab.com', '4ever@4ever-extension.stradios', 'activityOrganizer@sainathmurali.github.io', 'wifi-gen-badge@ponez.github.io', 'tray-drawer@igorcardosoy', 'quick-settings-tray@soltros', 'appindicatorsupport@rgcjonas.gmail.com', 'transparent-move@edjenn1998', 'rounded-windows@marcosgt.github.io', 'Rounded_Corners@lennart-k', 'sound-percentage@subashghimire.info.np', 'todav@aperte.dev', 'rss-feed@gnome-shell-extension.todevelopers.github.com', 'osd-volume-number@deminder', 'window-nativizer@everyx.github.io', 'todo.txt@bart.libert.gmail.com', 'sound-percentage@maestroschan.fr', 'glyphous@supsugam.github.com', 'drop-to-shell@gunwald.gitlab.com', 'gnome-center@smsanagustin.github.io', 'winzones@euschi.github.io', 'window-title-pro@eprahemi.github.io', 'panel-corners@aunetx', 'rounded-window-corners@fxgn', 'sysmonitor@talhasiddique7', 'system-monitor-panel@naimur', 'Vitals@CoreCoding.com', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'status-tray@keithvassallo.com', 'lid-switch@dhyandevp', 'ClipboardManger@hossamasr.com', 'quick-settings-tweaks@qwreey', 'silver-dock@simonlinuxcraft.github.io', 'sticky-notes@johanan.in', 'keyboard_modifiers_status@sneetsher', 'laccy@mlkonrad.github.com', 'litsycal@mlkonrad.github.com', 'focus-timer@focustimerhq.github.io', 'ampere@crian', 'altf4-power-menu@alphabeast97.github.io', 'tasks@fthx', 'dash-to-dock@micxgx.gmail.com', 'tilingshell@ferrarodomenico.com', 'window-padding@pvlamkhtn.github.io', 'cpu-temp@serfdon.com']
 favorite-apps=['net.nokyan.Resources.desktop', 'btop.desktop', 'org.gnome.Ptyxis.desktop', 'org.gnome.Nautilus.desktop', 'com.microsoft.VSCode.desktop', 'google-chrome-beta.desktop', 'brave-origin.desktop', 'helium.desktop', 'com.bitwarden.desktop.desktop', 'io.github.tanaybhomia.Whisp.desktop', 'org.gnome.TextEditor.desktop', 'co.hyprlab.Hylki.desktop', 'de.wwwtech.gitte.desktop', 'chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Profile_1.desktop', 'onlyoffice-desktopeditors.desktop', 'brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop']
 last-selected-power-profile='power-saver'
 looking-glass-history=['ps -o pid,rss,cmd -C gnome-shell']
@@ -1578,18 +1581,19 @@ status-style='circle'
 devices=['{"name":"5B10W13958","mac":"2688"}', '{"name":"ALT Clip","mac":"DA:91:B5:F8:27:51"}']
 
 [org/gnome/shell/extensions/blur-my-shell]
-pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_default_rounded': {'name': <'Default rounded'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000001'>, 'params': <{'unscaled_radius': <0>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur': {'name': <'Migrated dynamic blur'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.84999999999999998>}>}>]>}, 'pipeline_migrated_dynamic_blur_2': {'name': <'Migrated dynamic blur 2'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <0>, 'brightness': <0.75>}>}>]>}, 'pipeline_migrated_dynamic_blur_3': {'name': <'Migrated dynamic blur 3'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <100>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur_4': {'name': <'Migrated dynamic blur 4'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}, 'pipeline_default_light': {'name': <'Default (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_default_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_default_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.5)>, 'blend_mode': <3>}>}>]>}}
+pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_default_rounded': {'name': <'Default rounded'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000001'>, 'params': <{'unscaled_radius': <0>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur': {'name': <'Migrated dynamic blur'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.84999999999999998>}>}>]>}, 'pipeline_migrated_dynamic_blur_2': {'name': <'Migrated dynamic blur 2'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <0>, 'brightness': <0.75>}>}>]>}, 'pipeline_migrated_dynamic_blur_3': {'name': <'Migrated dynamic blur 3'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <100>, 'brightness': <1>}>}>]>}, 'pipeline_migrated_dynamic_blur_4': {'name': <'Migrated dynamic blur 4'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_migrated_dynamic_blur'>, 'params': <{'unscaled_radius': <60>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}, 'pipeline_default_light': {'name': <'Default (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_default_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_default_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.5)>, 'blend_mode': <0>}>}>]>}, 'pipeline_backdrop': {'name': <'Backdrop'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_backdrop_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>]>}, 'pipeline_dock': {'name': <'Dock'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_dock_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_dock_color'>, 'params': <{'color': <(0.12, 0.12, 0.13, 0.5)>}>}>]>}, 'pipeline_dock_light': {'name': <'Dock (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_dock_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_dock_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.65000000000000002)>}>}>]>}}
 rounded-blur-found=true
-settings-version=10
+settings-version=15
 
 [org/gnome/shell/extensions/blur-my-shell/appfolder]
 blur=true
 blur-behind-folders=false
+override-background=true
 pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-auto-mode=false
 pipeline-dark='pipeline_migrated_dynamic_blur_3'
 pipeline-light='pipeline_migrated_dynamic_blur_3'
-style-dialogs=1
+style-dialogs=2
 
 [org/gnome/shell/extensions/blur-my-shell/applications]
 blur=false
@@ -1599,12 +1603,14 @@ dynamic-opacity=false
 enable-all=true
 opacity=240
 pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 static-blur=false
 
 [org/gnome/shell/extensions/blur-my-shell/coverflow-alt-tab]
 pipeline='pipeline_default_rounded'
+pipeline-auto-mode=false
 
 [org/gnome/shell/extensions/blur-my-shell/dash-to-dock]
 blur=true
@@ -1615,28 +1621,33 @@ pipeline-auto-mode=false
 pipeline-dark='pipeline_default_rounded'
 pipeline-light='pipeline_default_rounded'
 static-blur=false
-style-dash-to-dock=0
+style-dash-to-dock=2
 
 [org/gnome/shell/extensions/blur-my-shell/lockscreen]
 pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 
 [org/gnome/shell/extensions/blur-my-shell/overview]
-pipeline='pipeline_migrated_dynamic_blur_3'
+blur=true
+override-overview-component-style=true
+pipeline='pipeline_default_rounded'
 pipeline-auto-mode=false
 pipeline-dark='pipeline_migrated_dynamic_blur_3'
 pipeline-light='pipeline_migrated_dynamic_blur_3'
-style-components=3
+style-components=2
 
 [org/gnome/shell/extensions/blur-my-shell/panel]
 blur=true
+contrast-panel=false
 corner-radius=0
 force-light-text=true
 override-background=true
 override-background-dynamically=false
 override-background-dynamically-mode=1
 pipeline='pipeline_default_rounded'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 rounded-corners=0
@@ -1648,22 +1659,26 @@ unblur-in-overview=false
 blur=true
 osk-corner-radius=7
 override-background=true
+override-corner-radii=true
 pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-auto-mode=false
 pipeline-dark='pipeline_migrated_dynamic_blur_2'
+pipeline-dialog-backdrop='pipeline_backdrop'
 pipeline-light='pipeline_migrated_dynamic_blur_2'
 preserve-shell-theme=true
 screenshot-corner-radius=36
 static-blur=false
-style-popup=0
+style-popup=2
 
 [org/gnome/shell/extensions/blur-my-shell/screenshot]
 pipeline='pipeline_migrated_dynamic_blur_3'
+pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default_light'
 
 [org/gnome/shell/extensions/blur-my-shell/window-list]
 pipeline='pipeline_default_rounded'
+pipeline-auto-mode=false
 
 [org/gnome/shell/extensions/bottom-dash-panel]
 accent-color=true
@@ -2570,7 +2585,7 @@ condition-strip='icons'
 hour-format='24h'
 live-night=true
 live-scene='cloud'
-live-temp=27.300000000000001
+live-temp=25.600000000000001
 menu-style='animated'
 text-emboss=false
 
