@@ -4,8 +4,8 @@ appindicatorsupport@rgcjonas.gmail.com
   Path: /home/earth/.local/share/gnome-shell/extensions/appindicatorsupport@rgcjonas.gmail.com
   URL: https://github.com/ubuntu/gnome-shell-extension-appindicator
   Version: 66
-  Enabled: Yes
-  State: ACTIVE
+  Enabled: No
+  State: INACTIVE
 
 user-theme@gnome-shell-extensions.gcampax.github.com
   Name: User Themes
@@ -14,7 +14,7 @@ user-theme@gnome-shell-extensions.gcampax.github.com
   URL: https://gitlab.gnome.org/GNOME/gnome-shell-extensions
   Version: 51.0 (78)
   Enabled: Yes
-  State: ACTIVE
+  State: ERROR
 
 drive-menu@gnome-shell-extensions.gcampax.github.com
   Name: Removable Drive Menu
@@ -344,7 +344,7 @@ IMPORTANT: the D-Bus interface has no access control. Any application in your se
 wctl is a separate download and is not installed with this extension. Get it and the documentation at https://carlo9890.github.io/gnome-window-control/
   Path: /home/earth/.local/share/gnome-shell/extensions/window-control@carlo9890.github.io
   URL: https://github.com/carlo9890/gnome-window-control
-  Version: 30 (12)
+  Version: 31 (13)
   Enabled: Yes
   State: ACTIVE
 
@@ -405,7 +405,7 @@ dock-window-preview@quivio
   Description: Preview open windows by hovering over a dock icon, then select a preview to activate its window. Uses GNOME Shell internal dock APIs to identify application icons.
   Path: /home/earth/.local/share/gnome-shell/extensions/dock-window-preview@quivio
   URL: https://github.com/teerprah/dock-window-preview
-  Version: 10
+  Version: 11 (13)
   Enabled: Yes
   State: ACTIVE
 
@@ -511,7 +511,7 @@ sticky-notes@johanan.in
 Clipboard: cut, copy, and paste in a note read and write the system clipboard, only when you use them.
   Path: /home/earth/.local/share/gnome-shell/extensions/sticky-notes@johanan.in
   URL: https://github.com/johanan-23/gnome-sticky-notes
-  Version: 9
+  Version: 10
   Enabled: Yes
   State: ACTIVE
 
@@ -529,7 +529,7 @@ wellbeing-screen-time@thfaix.github.io
   Description: Today's screen time from GNOME Wellbeing in the top bar (e.g. 08h40m), with a gauge toward your daily limit and the last 7 days in the dropdown. Reads GNOME's own session history; nothing leaves your machine.
   Path: /home/earth/.local/share/gnome-shell/extensions/wellbeing-screen-time@thfaix.github.io
   URL: https://github.com/thfaix/wellbeing-screen-time
-  Version: 1.1.1 (7)
+  Version: 1.2.0 (8)
   Enabled: No
   State: INITIALIZED
 
@@ -559,6 +559,15 @@ calculator-extension@edjenn1998.github.io
   Version: 1.0.0 (1)
   Enabled: No
   State: INITIALIZED
+
+classic-app-switcher-native@leleya-X
+  Name: Classic App Switcher Native
+  Description: A system-native, simplified fork of Classic App Switcher. Uses standard GNOME Shell menus and widgets, without global keybinding or prototype patches.
+  Path: /home/earth/.local/share/gnome-shell/extensions/classic-app-switcher-native@leleya-X
+  URL: https://github.com/leleya-X/classicappswitchernative
+  Version: 4.0.2 (2)
+  Enabled: Yes
+  State: ACTIVE
 
 apps-menu@gnome-shell-extensions.gcampax.github.com
   Name: Apps Menu

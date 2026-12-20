@@ -170,6 +170,7 @@ blur-behind-folders=false
 override-background=true
 pipeline='pipeline_migrated_dynamic_blur_3'
 pipeline-auto-mode=false
+pipeline-backdrop='pipeline_backdrop'
 pipeline-dark='pipeline_migrated_dynamic_blur_3'
 pipeline-light='pipeline_migrated_dynamic_blur_3'
 style-dialogs=2
@@ -222,13 +223,14 @@ blur=true
 contrast-panel=false
 corner-radius=0
 force-light-text=true
+match-theme-in-overview=false
 override-background=true
 override-background-dynamically=false
 override-background-dynamically-mode=1
 pipeline='pipeline_default_rounded'
 pipeline-auto-mode=false
-pipeline-dark='pipeline_default'
-pipeline-light='pipeline_default_light'
+pipeline-dark='pipeline_migrated_dynamic_blur_3'
+pipeline-light='pipeline_migrated_dynamic_blur_3'
 rounded-corners=0
 static-blur=false
 style-panel=0
@@ -236,6 +238,7 @@ unblur-in-overview=false
 
 [blur-my-shell/popup]
 blur=true
+blur-behind-dialogs=true
 osk-corner-radius=7
 override-background=true
 override-corner-radii=true
@@ -283,6 +286,9 @@ pref-indicator-paused-color='rgb(255,255,255)'
 pref-show-seconds=true
 state-paused=true
 state-tracked-time=0
+
+[classic-app-switcher-native]
+show-label=true
 
 [clipboard-indicator]
 cache-only-favorites=false
@@ -1022,8 +1028,8 @@ panel-position='right'
 auto-start=false
 
 [sticky-notes]
-note-height=450
-note-width=300
+note-height=250
+note-width=200
 
 [syncthing]
 menu=0
@@ -1163,8 +1169,8 @@ auto-location=true
 condition-strip='icons'
 hour-format='24h'
 live-night=true
-live-scene='cloud'
-live-temp=25.600000000000001
+live-scene='partly'
+live-temp=21.0
 menu-style='animated'
 text-emboss=false
 
